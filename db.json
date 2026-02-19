@@ -1,0 +1,25 @@
+{
+    "students":[
+        {
+            "id":1,
+            "name":"Billy",
+            "city":"NY",
+            "email":"billy@gmail.com",
+            "age":"40"
+        },
+            {
+            "id":2,
+            "name":"Jack",
+            "city":"Brooklyn",
+            "email":"Jack@gmail.com",
+            "age":"30"
+        },
+            {
+            "id":1,
+            "name":"John",
+            "city":"miami",
+            "email":"john@gmail.com",
+            "age":"35"
+        }
+    ]
+}
